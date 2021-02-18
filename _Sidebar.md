@@ -72,6 +72,23 @@
 - [wgPublicList](wgPublicList)
 - [~~wgURI~~](wgURI) (Deprecated)
 
+### Geonovum/Logius Configuration options
+
+- [specType](specType)
+- [pubDomain](pubDomain)
+- [pubSubDomain](pubSubDomain)
+- [nl_markdownSplitH1sections](nl_markdownSplitH1sections)
+- [nl_github](nl_github)
+- [nl_organisationName](nl_organisationName)
+- [nl_organisationPrefix](nl_organisationPrefix)
+- [nl_markdownTableClass](nl_markdownTableClass)
+- [nl_markdownEmbedImageInFigure](nl_markdownEmbedImageInFigure)
+- [nl_organisationStylesURL](nl_organisationStylesURL)
+- [nl_organisationPublishURL](nl_organisationPublishURL)
+- [nl_logo](nl_logo)
+- [emailcomments](nl_emailcomments)
+- [nl_emailcomments](nl_emailcomments)
+
 
 ### Linter rules
 
