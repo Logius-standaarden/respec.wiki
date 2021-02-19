@@ -77,6 +77,7 @@
 - [specType](specType)
 - [pubDomain](pubDomain)
 - [pubSubDomain](pubSubDomain)
+- [nl_addReleaseTagTitle](nl_addReleaseTagTitle)
 - [nl_markdownSplitH1sections](nl_markdownSplitH1sections)
 - [nl_github](nl_github)
 - [nl_organisationName](nl_organisationName)
