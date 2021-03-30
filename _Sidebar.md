@@ -75,14 +75,17 @@
 ### Geonovum/Logius Configuration options
 
 - [specType](specType)
+- [publishVersion](publishVersion)
+- [previousPublishVersion](previousPublishVersion)
 - [pubDomain](pubDomain)
-- [pubSubDomain](pubSubDomain)
+- [shortName](shortName)
 - [nl_addReleaseTagTitle](nl_addReleaseTagTitle)
 - [nl_markdownSplitH1sections](nl_markdownSplitH1sections)
 - [nl_github](nl_github)
 - [nl_organisationName](nl_organisationName)
 - [nl_organisationPrefix](nl_organisationPrefix)
 - [nl_markdownTableClass](nl_markdownTableClass)
+- [nl_markdownCodeClass](nl_markdownCodeClass)
 - [nl_markdownEmbedImageInFigure](nl_markdownEmbedImageInFigure)
 - [nl_organisationStylesURL](nl_organisationStylesURL)
 - [nl_organisationPublishURL](nl_organisationPublishURL)

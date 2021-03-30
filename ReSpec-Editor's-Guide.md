@@ -3,50 +3,85 @@ A ReSpec document is a HTML document that brings in the ReSpec script, defines a
 ```html "example": "A basic ReSpec document."
 <!DOCTYPE html>
 <html>
-<head>
-  <meta charset="utf-8">
-  <title>Replace me with a real title</title>
-  <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
-  <script class="remove">
-   // All config options at https://respec.org/docs/ 
-   var respecConfig = {
-      specStatus: "ED",
-      editors: [
-        { name: "Your Name", url: "https://your-site.com" },
-      ],
-      github: "some-org/mySpec",
-      shortName: "dahut",
-      xref: "web-platform",
-      group: "my-working-group",
-    };
-  </script>
-</head>
-<body>
-  <section id="abstract">
-    <p>This is required.</p>
-  </section>
-  <section id="sotd">
-    <p>This is required.</p>
-  </section>
-  <section data-dfn-for="Foo">
-    <h2>Start your spec!</h2>
-    <pre class="idl">
-    [Exposed=Window]
-    interface Foo {
-      attribute DOMString bar;
-      undefined doTheFoo();
-    };
-    </pre>
-    <p>The <dfn>Foo</dfn> interface represents a {{Foo}}.</p>
-    <p>
-      The <dfn>doTheFoo()</dfn> method does the foo. Call it by running
-      {{Foo/doTheFoo()}}.
-    </p>
-  </section>
-  <section id="conformance">
-    <p>This is required for specifications that contain normative material.</p>
-  </section>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <title>Replace me with a real title</title>
+    <script
+      src="https://www.w3.org/Tools/respec/respec-w3c"
+      class="remove"
+      defer
+    ></script>
+    <script class="remove">
+      // All config options at https://respec.org/docs/
+      var respecConfig = {
+        specStatus: "ED",
+        editors: [{ name: "Your Name", url: "https://your-site.com" }],
+        github: "some-org/mySpec",
+        shortName: "dahut",
+        xref: "web-platform",
+        group: "my-working-group",
+      };
+    </script>
+  </head>
+  <body>
+    <section id="abstract">
+      <p>This is required.</p>
+    </section>
+    <section id="sotd">
+      <p>This is required.</p>
+    </section>
+    <section class="informative">
+      <h2>Introduction</h2>
+      <p>Some informative introductory text.</p>
+      <aside class="note" title="A useful note">
+        <p>I'm a note!</p>
+      </aside>
+    </section>
+    <section>
+      <h2>A section</h2>
+      <aside class="example">
+        <p>This is an example.</p>
+        <pre class="js">
+        // Automatic syntax highlighting
+        function someJavaScript(){}
+        </pre>
+      </aside>
+      <section>
+        <h3>I'm a sub-section</h3>
+        <p class="issue" data-number="121">
+          <!-- Issue can automatically be populated from GitHub -->
+        </p>
+      </section>
+    </section>
+    <section data-dfn-for="Foo">
+      <h2>Start your spec!</h2>
+      <pre class="idl">
+        [Exposed=Window]
+        interface Foo {
+        attribute DOMString bar;
+        undefined doTheFoo();
+        };
+      </pre>
+      <p>The <dfn>Foo</dfn> interface represents a {{Foo}}.</p>
+      <p>
+        The <dfn>doTheFoo()</dfn> method does the foo. Call it by running
+        {{Foo/doTheFoo()}}.
+      </p>
+      <ol class="algorithm">
+        <li>A |variable:DOMString| can be declared like this.</li>
+      </ol>
+    </section>
+    <section id="conformance">
+      <p>
+        This is required for specifications that contain normative material.
+      </p>
+    </section>
+    <section class="appendix">
+      <h2>Change log</h2>
+      <p>Recent changes to this specification from GitHub:</p>
+      <rs-changelog from="some-git-tag"> </rs-changelog>
+    </section>
+  </body>
 </html>
 ```
 
@@ -77,20 +112,23 @@ ReSpec is configured using a JSON-like object, which is assigned to a `respecCon
   </script>
 ```
 
-### Specifying Configuration via URL
-
-Some of ReSpec's configuration options can be specified in the query string, and they override the options specified in the source. For example, you can override the `subtitle` by, for example, doing the following: `index.html?subtitle=This is a subtitle`.
-
-This is useful for quickly overriding configuration options without needing to directly edit the document itself (e.g., for the purpose of exporting a document draft with a different `specStatus`). 
-
 ## Structure
 
-This chapter covers all the aspects of a ReSpec document's structure that were not covered as part of the very basics. As usual, let's start with an [**example**](https://github.com/w3c/respec/blob/develop/examples/basic.html). It is fairly long as it needs a decent amount of content in order to exemplify some features, but it should nevertheless be easy to understand. Go on, open the [**example**](https://github.com/w3c/respec/blob/develop/examples/basic.html) in new tab (omitted here for brevity).
+ReSpec documents follow of a standard HTML document - as such, all HTML elements are supported. In particular, ReSpec documents will typically make use of the following HTML elements, each serving their expected roles in a document:
+  
+ * `<title>` or `<h1 id="title">` - The title of your document. 
+ * `<section>` - a section of document, which must include a `<h2>-<h6>`.
+ * `<h2>-<h6>`
+ * `<aside>` - used for notes, issues, etc.
+ * `<figure>` and `<figcaption>`
+ * `<table>`
+ * `<ul>` and `<ol>`
 
+See the example at the start of this document for typical usage. Some HTML elements get special treatment by ReSpec, as described in the following sections.  
 
 ### Title and Subtitle
 
-As noted in the previous chapter, the [`<title>`](title-element) of the document is reused as the title of the specification in the resulting document's h1. That way, they are always in sync and you need not worry about specifying it twice. However, if you need to add additional markup to your title, you can still use a [`<h1>`](h1-element) with `id="title"`.
+The [`<title>`](title-element) of the document is reused as the title of the specification in the resulting document's h1. That way, they are always in sync and you need not worry about specifying it twice. However, if you need to add additional markup to your title, you can still use a [`<h1>`](h1-element) with `id="title"`.
 
 ```html "example": "Specification title with custom markup."
 <h1 id="title">The <code>Foo</code> API</h1>
@@ -102,10 +140,13 @@ Optionally, you can also specify a [`subtitle`](subtitle) configuration option i
 <h2 id="subtitle">Subtitle here</h2>
 ```
 
+Which is rendered as:
+
+![Screenshot of subtitle](https://user-images.githubusercontent.com/870154/108663267-444b7380-7524-11eb-95b4-e94911c907c0.png)
 
 ### Editors & Authors
 
-Every specification must have some editors (at least one) and may have some authors (and maybe some former editors/authors also).
+Every specification must have some editors (at least one) and may have some authors (and maybe some former editors/authors also). Editors and authors are specified as [Person objects](person).
 
 Editors are the people in charge of the document. Authors are people who produced substantial contributions, but did not manage the document per se. Most of the time authors are not specified, but that practice varies between groups:
 
@@ -138,7 +179,9 @@ var respecConfig = {
 };
 ```
 
-Editors and authors are specified as [Person objects](person).
+Is rendered as:
+
+<img width="451" alt="Screenshot of Editors and Authors" src="https://user-images.githubusercontent.com/870154/108663393-8ffe1d00-7524-11eb-84b2-3baa74e8822d.png">
 
 ### Sections
 
@@ -146,21 +189,30 @@ ReSpec-based specifications require you to wrap your content in `<section>` elem
 
 Sections, subsections, appendices, and whatever other structural items are marked up in ReSpec using `<section>` elements.
 
-The first child element of a section is expected to be one of the h1-h6 elements. Any odd one will do, since whichever one you pick will be renamed to use the level that matches the depth at which your section is nested [✨](https://media.tenor.com/images/9f005edb649e847cc9250fbce91d4b23/tenor.gif "magic!"). As you can see, the example uses only h2 elements, but that is not what appears in the output. Using h2 everywhere is sort of a tacit convention, but if you prefer h5 that'll work just the same.
+```html "example": "Sections and sub-sections."
+<section>
+  <h2>A section</h2>
+  <p>Some text.</p>
+  <section class="informative">
+    <h3>I'm a sub-section</h3>
+    <p>Subsetion text.</p>
+  </section>
+</section>
+```
 
-Sections will be automatically numbered. If you wish a section to have a specific ID, then simply use an id attribute on it. If you don't, ReSpec will generate one for you based on the section title, and will ensure that it is unique.
+Which is rendered as: 
 
-ReSpec sections understand some specific classes. First is the [`introductory`](introductory) CSS class. It is used (rarely) for preliminary content that sits at the beginning of the document and which is not expected to be linked to from the table of contents. The abstract, SotD, and <abbr title="Table of Contents">ToC</abbr> sections automatically fall into this category (you need not worry about flagging them as such); the example above adds an “Overview” section exemplifying the behavior. If you do wish all the introductory sections to be present in the ToC, see [`tocIntroductory`](tocIntroductory).
+<img width="904" alt="Screenshot of a  section and a sub-section=" src="https://user-images.githubusercontent.com/870154/108663975-e61f9000-7525-11eb-946d-a8b9b5518eb3.png">
 
-Then is the [`informative`](informative) CSS class, as seen on “Introduction” section in the example. It is used for regular sections or appendices that are not meant to contain normative material. It will automatically preface its content with the well-known “This section is non-normative” paragraph.
+As shown, sections are automatically numbered. If you wish a section to have a specific ID, then simply use an `id` attribute on it. If you don't, ReSpec will generate one for you based on the section title, and will ensure that it is unique.
 
-And finally is the [`appendix`](appendix) CSS class. It marks a section as being an appendix, as can be seen appearing at the end of the example. One important thing to know about appendix sections is that all the sections that follow an appendix will also be marked as appendices.
+ReSpec sections understand some specific CSS classes: [`introductory`](introductory), [`informative`](informative), and [`appendix`](appendix).
 
-If you wish to link to a section and have its number and title automatically appear as part of the link, then you can use an empty anchor pointing to that ID, as in `<a href='#foo'></a>`. The “Overview” section contains an example of that.
+If you wish to link to a section and have its number and title automatically appear as part of the link, then you can use the special syntax`[[[!#some-id]]]`.
 
-A table of contents is generated automatically and placed right after the SotD. If you have a deeply nested document structure and find that the ToC is either too long or too deep, you can use the [maxTocLevel](maxTocLevel) option to limit how deep it goes. In the example used above, there is no limit and indeed one section is numbered 4.1.1.1.1.1 — rather deep. Setting [`maxTocLevel`](maxTocLevel) to other values will yield different results (other example with `maxTocLevel: 2`). If you only have some sections that you would like excluded from the ToC, you can add the class [`notoc`](notoc) to associated section element and it will be omitted.
+### Table of Contents
 
-The more observant readers will have noted that ReSpec also inserts some strange-looking comments in the generated source, that look like `<!-- OddPage -->`. These are present so that [html2ps](https://linux.die.net/man/1/html2ps) knows how to paginate correctly. Perhaps not useful to most but helpful to those who rely on it for printing, and harmless.
+A table of contents is generated automatically and placed right after the SotD. If you have a deeply nested document structure and find that the ToC is either too long or too deep, you can use the [maxTocLevel](maxTocLevel) option to limit how deep it goes. 
 
 If for whatever reason you wish to have no table of contents, simply set the configuration option [`noTOC`](noTOC) to `true`.
 
@@ -168,13 +220,32 @@ If for whatever reason you wish to have no table of contents, simply set the con
 
 Figures are also supported natively, using the `<figure>` and `<figcaption>` elements, and exhibit some features similar to sections. They are automatically granted an ID, and the caption is remembered for use elsewhere, as described below.
 
-The `Table of Figures` is not generated by default, but making it happen is straightforward: all you need to do is add a section with ID `"tof"` anywhere in the document. ReSpec will do its best to guess if it should be an appendix, introductory, or just a regular section. Because the list has no depth, there is no equivalent to [`maxTocLevel`](maxTocLevel).
+```html "example": "Figure and list of figures."
+<figure id="figure">
+  <img src="figure.svg" alt="W3C Logo" />
+  <figcaption>The W3C logo</figcaption>
+</figure>
+```
 
-And finally, automatic linking to figures works just as it does for sections, with `<a href='#foo-figures'></a>`. 
+Which renders as:
+
+<img width="276" alt="Screenshot of a figure and figure caption" src="https://user-images.githubusercontent.com/870154/108666252-d0609980-752a-11eb-8f9b-3f5c759f41bc.png">
+
+Automatic linking to figures works just as it does for sections, with `[[[!#some-figure]]]`.
+
+The "List of Figures" is not generated by default: to add one, include `<section id="tof">` anywhere in the document. ReSpec will do its best to guess if it should be an appendix, introductory, or just a regular section.
+
+```html "example": "Generating a list of figures" 
+<section id="tof"></section>
+```
+
+Renders as:
+
+<img width="247" alt="Screenshot showing a list of figures" src="https://user-images.githubusercontent.com/870154/108666350-01d96500-752b-11eb-96c0-ae00412c2dfc.png">
 
 ### Examples & Syntax Highlighting
 
-Any `pre` or `aside` element that has the example class on it will get the additional example header and style. Content inside [pre elements](pre-and-code-elements) is syntax highlighted. The syntax highlighter does not need to be instructed about which language it is highlighting and will try to do a decent job of guessing.
+Any `pre` or `aside` element that has the `example` CSS class will get the additional example header and style. Content inside [pre elements](pre-and-code-elements) is syntax highlighted. The syntax highlighter does not need to be instructed about which language it is highlighting and will try to do a decent job of guessing.
 
 You can disable syntax highlighting on a pre element by adding a "[nohighlight](nohighlight)" class.
 
@@ -196,13 +267,33 @@ Finally, at times, you may wish to perform a quick and dirty transformation of s
 
 Many repetitive tasks happen at the level of inline text, and ReSpec helps with those as well. This chapter covers references, along with the SpecRef database, the handling of abbreviations and acronyms, automatic RFC 2119 keyword detection, dfn definitions, and easier in-document linking.
 
-#### RFC 2119
+#### RFC2119 Keywords
 
-A very common construct in specifications is to use keywords defined in RFC 2119 which indicate precisely, using commonly agreed conventions, what requirements are placed on an implementation with what degree of strength (e.g., MUST, SHOULD NOT). All you need to do as an author is to include an all-caps MUST in your source and it will automatically get marked up as such (with the accompanying style applied to it afterwards).
+ReSpec specifications are RFC2119 keyword aware (i.e., it knows about "MUST", "SHOULD NOT", etc.). 
+
+Adding a `<section id="conformance">` tells ReSpec that the specification is dealing with "normative" statements. ReSpec can then warn if RFC2119 keywords are accidentally used in informative/non-normative contexts.
+
+```HTML "example": "Using RFC2119 keywords"
+<section>
+  <h2>Requirements</h2>
+  <p>A user agent MUST do something.</p>
+</section>
+<section id="conformance"></section>
+```
+
+Renders as:
+
+<img width="827" alt="Screenshot of RFC2119 usage" src="https://user-images.githubusercontent.com/870154/108667340-19195200-752d-11eb-802f-a421afdeaa6d.png">
+
 
 #### Abbreviations & Acronyms
 
 HTML supports functionality to mark abbreviations and acronyms (using `<abbr>`), using the title attribute to provide the expanded version. This is something that's nice to do once, but tedious to repeat every time that a given term is used. What ReSpec does is that it allows you to do it just once, and it will detect all other uses of the same in the text and will automatically mark them up in the same way.
+
+```HTML 
+<p>The <abbr title="world wide web">WWW</abbr>.</p>
+<p>The WWW.</p>
+```
 
 #### Inline Code
 
@@ -408,3 +499,10 @@ If a `section` element with id `bp-summary` is present, then a summary list of b
 ```html
 <section id="bp-summary"></section>
 ```
+
+### Advanced: Specifying Configuration via URL
+
+Some of ReSpec's configuration options can be specified in the query string, and they override the options specified in the source. For example, you can override the `subtitle` by, for example, doing the following: `index.html?subtitle=This is a subtitle`.
+
+This is useful for quickly overriding configuration options without needing to directly edit the document itself (e.g., for the purpose of exporting a document draft with a different `specStatus`). 
+

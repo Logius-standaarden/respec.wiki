@@ -12,6 +12,6 @@ If you want to hack on ReSpec, we also have a [Developers Guide](Developers-Guid
 
 The official support channel for ReSpec is [spec-prod@w3.org](mailto:spec-prod@w3.org). The [mailing list archives](http://lists.w3.org/Archives/Public/spec-prod/) are available. You can subscribe by sending email to [spec-prod-request@w3.org](mailto:spec-prod-request@w3.org?subject=subscribe) with "subscribe" as the subject line.
 
-## Logius/Geonovum 
+## Geonovum/Logius 
 
 This Wiki has been cloned from the official W3c wiki at [https://github.com/w3c/respec/wiki](https://github.com/w3c/respec/wiki). This wiki describes a number of additional config parameters that have been added to the W3c version to deal with specific styling and governance demands from Geonovum and Logius.

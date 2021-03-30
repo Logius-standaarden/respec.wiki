@@ -1,4 +1,4 @@
-## nl_organisationPublishURL
+# `nl_organisationPublishURL`
 
 
 nl_organisationPublishURL points to organisation specific publication page, used in header. It  defaults to  https://docs.geostandaarden.nl/" if not set.

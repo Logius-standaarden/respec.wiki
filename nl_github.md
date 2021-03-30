@@ -1,6 +1,6 @@
-## nl_github
+# `nl_github`
 
-Respec will use the the config option [github](github) to associate your specification with a repository on GitHub. This automatically generates links for the a.o issueBase and revision history. 
+Respec will use the the config option [`github`](github) to associate your specification with a repository on GitHub. This automatically generates links for the a.o issueBase and revision history. 
 
 However, in the Dutch situation we sometimes host a repository at another location than its issue base. This particular use case is in effect for the  [API Design Rules](https://publicatie.centrumvoorstandaarden.nl/api/adr/).
 

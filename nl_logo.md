@@ -1,4 +1,4 @@
-## nl_logo
+# `nl_logo`
 
 nl_logo refers to company logo defaults to https://tools.geostandaarden.nl/respec/style/logos/Geonovum.svg
 
