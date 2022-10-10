@@ -93,6 +93,10 @@
 - [emailcomments](nl_emailcomments)
 - [nl_emailcomments](nl_emailcomments)
 
+### New Configuration options
+- [govTextCode](govTextCode)
+- [governanceTypeText](governanceTypeText)
+
 
 ### Linter rules
 
