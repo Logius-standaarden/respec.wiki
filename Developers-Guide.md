@@ -10,7 +10,7 @@ gesplitst in 2 delen: document configs en organisatie configs.
 Deze files worden geladen in de index.html file met:  
 ```<script src="CONFIG_FILE_SRC" class="remove"></script>```  
 Daarna worden alle config files in één respecConfig object gezet:  
-```<script>const respecConfig = { ...organisationConfig, ...config }</script>```
+```<script>const respecConfig = { ...organisationConfig, ...config }</script>```  
 Nieuwe files kunnen variabelen in oudere files overschrijven. Variabelen
 die aan de meest rechtse kant tussen de { } staan overschrijven eerdere variabelen.
 
@@ -58,7 +58,7 @@ breekt. Een config is recommended als het alleen impact heeft op zichzelf.
 
 
 ## Test html build
-Het is goed om de node packages up-to-date te houden. Maar omdat die 
+Het is goed om de Node.js packages up-to-date te houden. Maar omdat die 
 packages van 3e partijen zijn is het handig om wel te controleren of 
 het document nog wel naar behoren werkt na een update. Het test-html-build
 script maakt een snapshot en vergelijkt de html met een stabiele 

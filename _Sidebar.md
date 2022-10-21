@@ -96,9 +96,11 @@
 ### New Configuration options
 - [govTextCode](govTextCode)
 - [governanceTypeText](governanceTypeText)
-- [specStatus](specStatus)
 - [useLogo](useLogo)
 - [useSideBar](useSideBar)
+- [sotdText](sotdText)
+- [labelText](labelText)
+- [labelColorTable](labelColorTable)
 
 
 ### Linter rules
