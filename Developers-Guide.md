@@ -2,7 +2,7 @@ In deze Developers guide zal er een beschrijving gegeven
 worden van de functionaliteiten die specifiek zijn aan het 
 Logius profiel. Voor de algemene development guide voor de rest van 
 ReSpec raden we aan om de officiële ReSpec development guide te gebruiken:
-https://github.com/w3c/respec/wiki/Developers-Guide
+https://github.com/w3c/respec/wiki/Developers-Guide.
 
 ## Config files
 ReSpec gebruikt een config file, binnen de Logius build word deze file
