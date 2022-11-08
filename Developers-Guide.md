@@ -62,5 +62,5 @@ Het is goed om de Node.js packages up-to-date te houden. Maar omdat die
 packages van 3e partijen zijn is het handig om wel te controleren of 
 het document nog wel naar behoren werkt na een update. Het test-html-build
 script maakt een snapshot en vergelijkt de html met een stabiele 
-snapshot. Als er dus onverwachte veranderingen zijn kunnen die makkelijk
+snapshot (respec profiel word geladen van centrum voor standaarden). Als er dus onverwachte veranderingen zijn kunnen die makkelijk
 ontdekt worden.
