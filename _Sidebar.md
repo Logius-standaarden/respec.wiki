@@ -102,8 +102,8 @@
 - [labelText](labelText)
 - [labelColorTable](labelColorTable)
 - [localisationStrings](localizationStrings)
-- [licenses](licenses.md)
-- [content](content.md)
+- [licenses](licenses)
+- [content](content)
 
 
 ### Linter rules
