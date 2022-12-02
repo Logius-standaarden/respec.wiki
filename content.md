@@ -1,6 +1,6 @@
 # `content`
 
-Content is een serie van key:value pairs. De keys zijn de namen van de markdown bestanden. Als value kan je eventueel CSS-classes toevoegen. Kijk voor uitleg en een lijst van mogelijke respec classes naar [de ReSpec documentatie](https://respec.org/docs/#css-classes). Als er geen class toegevoegd hoeft te worden is de value een lege string: `""`. 
+Content is a serie of key:value pairs. The keys are the names of the markdown files. If you want to add a CSS-class to the file you can add the name of the class as the value of the pair. For examples of the classes look at [the ReSpec documentation](https://respec.org/docs/#css-classes). If you don't want to add a class you can give the pair an empty string: `""`. 
 
 ## Example
 

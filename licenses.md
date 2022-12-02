@@ -1,6 +1,6 @@
 # `licenses`
 
-Licenses is an series of objects that describe what a license code stands for and makes setting the correct license in your document easier.
+Licenses is a series of objects that describe what a license code stands for and makes setting the correct license in your document easier.
 
 ## Example
 
@@ -19,5 +19,5 @@ licenses: {
       url: "https://creativecommons.org/licenses/by/4.0/legalcode",
       image: "https://tools.geostandaarden.nl/respec/style/logos/cc-by.svg",
   }
-};
+}
 ```

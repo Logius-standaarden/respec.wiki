@@ -16,5 +16,5 @@ const localizationStrings = {
     wv: "Werkversie",
     cv: "Consultatieversie",
   },
-};
+}
 ```
