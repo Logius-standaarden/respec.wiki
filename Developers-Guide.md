@@ -1,11 +1,11 @@
 In deze Developers guide zal er een beschrijving gegeven 
 worden van de functionaliteiten die specifiek zijn aan het 
-Logius profiel. Voor de algemene development guide voor de rest van 
+NL GOV profiel. Voor de algemene development guide voor de rest van 
 ReSpec raden we aan om de officiële ReSpec development guide te gebruiken:
 https://github.com/w3c/respec/wiki/Developers-Guide.
 
 ## Configuratie files
-ReSpec gebruikt een config file, binnen de Logius build word deze file
+ReSpec gebruikt een config file, binnen de Logius build wordt deze file
 gesplitst in 2 delen: _document configs_ en _organisatie configs_. 
 Deze files worden geladen in de index.html file met:  
 ```<script src="CONFIG_FILE_SRC" class="remove"></script>```  
@@ -46,7 +46,7 @@ uit de index file om te bepalen welke vertaling hij moet gebruiken.
 ## Config warner
 ReSpec geeft de mogelijkheid om errors en warnings aan gebruikers te 
 geven. Omdat missende config opties het renderen van sommige onderdelen
-blokkeert, is het belangrijk dat een gebruiker weet als er een belangenrijke
+blokkeert, is het belangrijk dat een gebruiker weet als er een belangrijke
 config mist. Om het makkelijker te maken om bij te houden welke config opties vereist zijn is de config warner plugin gemaakt.
  De config warner plugin heeft 2 arrays: ``requiredConfigs`` en 
 ``recommendedConfigs``. Missende ``requiredConfigs`` geven een error,
@@ -63,6 +63,6 @@ Het is goed om de Node.js packages up-to-date te houden. Maar omdat die
 packages van 3e partijen zijn is het handig om wel te controleren of 
 het document nog wel naar behoren werkt na een update. Het test-html-build
 script maakt een snapshot en vergelijkt de html met een stabiele 
-snapshot (respec profiel wordt geladen van centrum voor standaarden). Als er dus onverwachte veranderingen zijn kunnen die makkelijk
+snapshot (respec profiel wordt geladen van gitdocumentatie.logius.nl). Als er dus onverwachte veranderingen zijn kunnen die makkelijk
 ontdekt worden.
-De test is te runnen met `npm run compare:builds` maar de test zit ook in de push GitHub workflow en word dus ook uitgevoerd na een push naar de main branch.
+De test is te runnen met `npm run compare:builds` maar de test zit ook in de push GitHub workflow en word dus ook uitgevoerd na een push naar de main branch. Na het uitvoeren van de test zijn de outputs ervan te vinden in action die de test heeft uitgevoerd. Die actions zijn te vinden onder de actions tab op github.
