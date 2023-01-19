@@ -72,7 +72,7 @@
 - [wgPublicList](wgPublicList)
 - [~~wgURI~~](wgURI) (Deprecated)
 
-### Geonovum/Logius Configuration options
+### NL-GOV Configuration options
 
 - [specType](specType)
 - [publishVersion](publishVersion)
@@ -92,8 +92,6 @@
 - [nl_logo](nl_logo)
 - [emailcomments](nl_emailcomments)
 - [nl_emailcomments](nl_emailcomments)
-
-### New Configuration options
 - [govTextCode](govTextCode)
 - [governanceTypeText](governanceTypeText)
 - [useLogo](useLogo)
@@ -104,6 +102,7 @@
 - [localisationStrings](localizationStrings)
 - [licenses](licenses)
 - [content](content)
+- [title](title)
 
 
 ### Linter rules
