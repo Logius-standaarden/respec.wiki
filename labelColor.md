@@ -1,4 +1,4 @@
-# `labelColorTable`
+# `labelColor`
 
 This option is used to add an object that contains different colors that can be used for the bar on the side of the document.
 
@@ -8,7 +8,7 @@ What color is used is determent by what [specType](specType) is selected.
 
 ```js "example": "adding translations to governanctTypeText"
 const respecConfig = {
-  labelColorTable: {
+  labelColor: {
     def: "#154273",
     wv: "#32a852",
     cv: "#2fdaed",
