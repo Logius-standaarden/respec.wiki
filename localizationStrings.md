@@ -4,17 +4,43 @@ LocalisationStrings is a series of javascript objects which are used to provide 
 
 ## Example
 
-```js "example": "adding translations to template words and phrases"
-const localizationStrings = {
-  en: {
-    sotd: "Status of This Document",
-    wv: "Draft",
-    cv: "Recommendation",
-  },
-  nl: {
-    sotd: "Status van dit document",
-    wv: "Werkversie",
-    cv: "Consultatieversie",
-  },
+```js
+localizationStrings: {
+	en: {
+		wv: "Draft",
+		cv: "Recommendation",
+		vv: "Proposed recommendation",
+		def: "Definitive version",
+		basis: "Document",
+		eo: "Outdated version",
+		tg: "Rescinded version",
+		no: "Norm",
+		st: "Standard",
+		im: "Information model",
+		pr: "Guideline",
+		hr: "Guide",
+		wa: "Proposed recommendation",
+		al: "General",
+		bd: "Governance documentation",
+		bp: "Best practice",
+	},
+	nl: {
+		wv: "Werkversie",
+		cv: "Consultatieversie",
+		vv: "Versie ter vaststelling",
+		def: "Vastgestelde versie",
+		basis: "Document",
+		eo: "Verouderde versie",
+		tg: "Teruggetrokken versie",
+		no: "Norm",
+		st: "Standaard",
+		im: "Informatiemodel",
+		pr: "Praktijkrichtlijn",
+		hr: "Handreiking",
+		wa: "Werkafspraak",
+		al: "Algemeen",
+		bd: "Beheerdocumentatie",
+		bp: "Best practice",
+	},
 }
 ```
