@@ -9,9 +9,9 @@ It takes either a string (URL to your repo or a string of format: `org/repo`) or
 
 This automatically generates:
 
-- [githubAPI](githubAPI)
-- [issueBase](issueBase)
-- [edDraftURI](edDraftURI)
+- `githubAPI`
+- `issueBase`
+- [`edDraftURI`](edDraftURI)
 
 It also adds an object to [otherLinks](otherLinks) for under "Participate", with the appropriate links to your GitHub repository.
 

@@ -1,11 +1,7 @@
 # `edDraftURI`
 
-The draft version URI must be specified here.
-An array of strings can be provided.
-If the string is an entity name from `respecConfig`, the value will be used.
-If not, the string will be used verbatim.
+The draft version URI can be optionally specified here. If omitted (recommended), the GitHub Pages URI will be deduced from [`github`](github).
 
-The values of `publishDate` and `previousPublishDate` are formated as YYYY-MM-DD.
 
 ## Example
 
