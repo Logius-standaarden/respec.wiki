@@ -7,6 +7,8 @@ If not, the string will be used verbatim.
 
 The values of `publishDate` and `previousPublishDate` are formated as YYYYMMDD.
 
+With [`specStatus`](specStatus) set to `WV` (werkversie), the value of [`edDraftURI`](edDraftURI) will be used instead, which is the GitHub Pages location by default.
+
 ## Example
 
 ```js
