@@ -1,4 +1,4 @@
-# `prevousPublishVersion`
+# `previousPublishVersion`
  
 `previousPublishVersion` contains the previous published version preferably in SEMVER notation.
 
